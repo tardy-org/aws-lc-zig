@@ -1,0 +1,22 @@
+.{
+    .name = .aws_lc,
+    .version = "1.73.0",
+    .fingerprint = 0x3a0133355886a4a7,
+    .minimum_zig_version = "0.18.0-dev.6981+2385a0153",
+    .dependencies = .{
+        .upstream = .{
+            .url = "https://github.com/aws/aws-lc/archive/refs/tags/v5.15.0.tar.gz",
+            .hash = "N-V-__8AAE0N8hJ-yPwU2dYxwjVeQQ_kykYVjkm_BxpoLzF2",
+        },
+        .nasm = .{
+            .url = "https://github.com/allyourcodebase/nasm/archive/f11aa6ed5a7eb339259b3439b3e47d58dba998cc.tar.gz",
+            .hash = "nasm-3.0.1-B_NnpSJUAABp8P_x6B1dPmYEcBVlfF06ZpyWcCvl461C",
+            .lazy = true,
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "gen",
+    },
+}
